@@ -16,7 +16,7 @@ Get the newest version from **[Releases](https://github.com/Talha-2/ownweight-gp
 |---|---|
 | Windows 10/11 (64-bit) | `Ownweight-GPU-<version>-win-x64.exe` |
 | macOS (Apple Silicon) | `Ownweight-GPU-<version>-mac-arm64.dmg` |
-| Linux (64-bit) | `Ownweight-GPU-<version>-linux-x64.AppImage` |
+| Linux (64-bit) | `Ownweight-GPU-<version>-linux-x86_64.AppImage` |
 
 The builds aren't code-signed yet, so the system asks before opening them the first time:
 - **Windows:** "Windows protected your PC" → **More info** → **Run anyway**.
